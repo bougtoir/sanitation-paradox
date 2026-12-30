@@ -1,0 +1,14 @@
+# Dual-Scope License Notice
+
+Copyright (c) 2026 Onishi Tatsuki (ORCID: 0000-0001-7261-9062)
+
+This repository uses two separate licenses for distinct author-owned artifacts:
+
+1. **Author-owned source code, scripts, tests, and configuration** (`src/`, `tests/`, `scripts/`, `config/`, `pyproject.toml`):
+   Licensed under the **MIT License** — see [`LICENSE-CODE`](./LICENSE-CODE).
+
+2. **Author-owned generated figures, numerical datasets, and quantitative tables** (`manuscript/phase2/figures/`, `results/`):
+   Licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)** — see [`LICENSE-DATA-FIGURES`](./LICENSE-DATA-FIGURES).
+
+3. **Third-party bibliographic metadata and external references** (`references/raw/`, `manuscript/phase2/references_verified_phase2.bib`):
+   Third-party metadata records (e.g., Crossref API JSON responses) remain subject to their respective original sources and terms and are **not** relicensed under MIT or CC BY 4.0. Copyrighted or non-redistributable third-party full-text articles (including CC BY-NC-ND open-access XML such as `PMC13852261`) are intentionally excluded from this repository.

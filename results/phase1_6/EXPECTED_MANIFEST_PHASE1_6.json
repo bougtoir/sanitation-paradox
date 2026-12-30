@@ -1,0 +1,65 @@
+{
+  "schema_version": "phase1_6_manifest_v1",
+  "deterministic_file_sha256": {
+    "results/phase1_6/sec1_pulsed/sec1_pulsed_51x51_closure.csv": {
+      "sha256": "caf58a72b464ec0434c49cb424a5ce3854e7448e07d1734ff56124cce095b63e",
+      "size_bytes": 876595
+    },
+    "results/phase1_6/sec1_pulsed/sec1_pulsed_3rd_level_audit_cells.csv": {
+      "sha256": "7c87c9ecb4a9a89f57a09898ce98b71175482a0deea4e93406bb164a0a0d6d6c",
+      "size_bytes": 68018
+    },
+    "results/phase1_6/sec1_pulsed/fig_1_6_sec1_pulsed_closure.png": {
+      "sha256": "652001d85e0bb8144bcb766158f09d72346b10c4c472278bdeb1eb3886ccaa9a",
+      "size_bytes": 596535
+    },
+    "results/phase1_6/sec2_policy_envelope/sec2_boundary_qualification_table.csv": {
+      "sha256": "c765676d13c3b7c74d39dd29de087ce6d94c66ecafbaa48f63248cd56d1688f1",
+      "size_bytes": 859
+    },
+    "results/phase1_6/sec2_policy_envelope/sec2_policy_envelope_summary_1_6.json": {
+      "sha256": "dff015430e4fa9c4414adc70e81920b7ccb3bd6187c15c88fd22aceb6962b4cb",
+      "size_bytes": 3218
+    },
+    "results/phase1_6/sec2_policy_envelope/P2_policy_envelope_801x801_arrays.npz": {
+      "sha256": "85103526ab42e72d158aaf80fddea182b7a6b4527ca0cddb583cfc10c579f20b",
+      "size_bytes": 4353363
+    },
+    "results/phase1_6/sec2_policy_envelope/fig_1_6_sec2_p2_policy_envelope_801.png": {
+      "sha256": "95b15b3e8733e9a3e7e3bf396154d3a72e2555a61569f506e9c9e83f75bf1212",
+      "size_bytes": 323325
+    }
+  },
+  "semantic_json_sha256": {
+    "results/phase1_6/sec1_pulsed/sec1_pulsed_closure_summary.json": "edda25466901e23a112331da100c3242b4a1b77ba0944dd662b0193a24d5ab5e"
+  },
+  "canonical_801x801_npz_array_sha256": {
+    "J_A_f32": "4349a3ae036f3f4d2eb4a0cbb03e7bf9d71263b35a3e96025b96974606405d97",
+    "J_B_f32": "1870058f3759ab40332330570763a04ecd017e84dba25c0bec36aedf27e2da09",
+    "J_C_best_f32": "c1407c4a8a76c95832347ae4bdc763e05e0a81581c4074c4a6bf1e6617ad26f5",
+    "J_C_full_f32": "7a64cad581e5b4391293423ee3b09ebe04af75028ff3da6a274b0c4eac015884",
+    "J_C_leave_f32": "9d8d87b9f4e5c87546e138dbd01a395ec97485060c44a1d54966c3c4651f355d",
+    "b_axis": "22cb27441fbf3b57e9ec33c148ba5a74fc8ebf642aac5b11e1074a8f06fcb3e3",
+    "env_le_budget_category": "d56090f00bedd590465eb96a38c39a9d172f1fad088e23ec373d6787b51fb01e",
+    "gamma_axis": "a0b9f0e2cbf1a8f2a08350a3ad003685464710d8d863c4ebd228a79d3a341e81",
+    "pre_equal_spend_category": "18a321140e41b8e3ecd042ba727d623cae8a526878be6b51236968f2dd60cee6"
+  },
+  "pdf_structural_checks": {
+    "results/phase1_6/sec1_pulsed/fig_1_6_sec1_pulsed_closure.pdf": {
+      "valid_pdf_header": true,
+      "min_size_ok": true,
+      "note": "PDF metadata timestamps vary across runs; verified by structure rather than byte hash."
+    },
+    "results/phase1_6/sec2_policy_envelope/fig_1_6_sec2_p2_policy_envelope_801.pdf": {
+      "valid_pdf_header": true,
+      "min_size_ok": true,
+      "note": "PDF metadata timestamps vary across runs; verified by structure rather than byte hash."
+    }
+  },
+  "hard_scientific_invariants": {
+    "u_zero_false_positives_verified": 0,
+    "no_competition_null_121_cells_positive_count": 0,
+    "failed_cells_verified": 0,
+    "sign_reversals_nominal_vs_verified": 0
+  }
+}

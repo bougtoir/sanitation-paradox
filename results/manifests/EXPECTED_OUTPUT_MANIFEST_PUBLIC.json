@@ -1,0 +1,26 @@
+{
+  "bibtex_sha256": "f314870a93815cbf50d21c2074141090eb3df117a0ae964cec1a461371e762cf",
+  "figure_pdf_valid": {
+    "fig1_ecological_mechanism_and_nulls.pdf": true,
+    "fig2_policy_envelope_801x801.pdf": true,
+    "fig3_finite_n_scaling_and_sawtooth.pdf": true,
+    "fig4_pulsed_cleaning_closure.pdf": true,
+    "fig5_network_and_crct_planning.pdf": true
+  },
+  "figure_png_sha256": {
+    "fig1_ecological_mechanism_and_nulls.png": "b109cad73b51577baa2e5f95d13d2fa76b8e606b565c67ee2e63b8cd9e6be989",
+    "fig2_policy_envelope_801x801.png": "00e18ac4efe229845e23685b2b84dc940a5344ba8d36d7fa01d4c8d26004f700",
+    "fig3_finite_n_scaling_and_sawtooth.png": "06c7cd23ccdbebd179effba0bfc05bee7d41d3ebeb24146f95c23ae468e47c35",
+    "fig4_pulsed_cleaning_closure.png": "b9549a0d91f8d96d9eea3510e6434943571728dae81a0a8a92efe16d7a860bd1",
+    "fig5_network_and_crct_planning.png": "91c2dbb09aa59e29eed63e7cff9a42571e636eefe7d423b0157e507ccd37be8e"
+  },
+  "pdf_note": "Matplotlib PDF metadata timestamps can vary; PNGs, BibTeX, and CSV/JSON tables are verified by exact SHA-256.",
+  "quantitative_summary_sha256": "60c4f212d503419eeb71960d07b72a482380afc2502d079f94123055abefa6ff",
+  "table_csv_sha256": {
+    "table1_model_parameters.csv": "a1db11292b2bf4d2f0e87e1ce7ec318a7a68b489131f8952a4696d5676ad2771",
+    "table2_policy_envelope_801x801.csv": "83574c67681d8c701da39a7a4a10f39e91700073e169509df70b0c802b7b1694",
+    "table3_pulsed_numerical_audit.csv": "55fb3606c633795df54ab64b0adaee7e0b5916f4771831bee078755e453a010b",
+    "table4a_network_n24_weighted_Jw.csv": "4d493034235e1d43be36746e47e039989e5bc8448afa250afa1d793038b9be0a",
+    "table4b_crct_mc_censoring.csv": "ef384772205fe564666624e2f1ddd42ef872a73084cddb52bd7a929c31261838"
+  }
+}

@@ -1,0 +1,11 @@
+mu,policy,policy_scope,total_J_H_avg,total_cost,budget_parity_err,max_quad_err_H,random_policy_sample_sd,random_policy_min_J,random_policy_max_J,n_draws,n_failed,status
+0.02,A_baseline,ex_ante_heuristic_not_global_optimum,4.6847,0.0,0.0,6.531109918099058e-05,,,,1,0,CONVERGED
+0.02,B_breadth_h025,ex_ante_heuristic_not_global_optimum,6.364181,6.0,0.0,0.0004254672620837378,,,,1,0,CONVERGED
+0.02,C_ex_ante_hub_plus_source,ex_ante_heuristic_not_global_optimum,3.698727,6.0,0.0,0.0005833823641202921,,,,1,0,CONVERGED
+0.02,C_ex_ante_source_plus_downstream,ex_ante_heuristic_not_global_optimum,3.798036,6.0,0.0,0.0004610106664652373,,,,1,0,CONVERGED
+0.02,C_random_depth_mean_20draws,ex_ante_random_benchmark_not_global_optimum,4.1901,6.0,0.0,0.0005061724343365567,0.126485,3.945149,4.302101,20,0,FINITE_HORIZON_VALID_ALL_20
+0.15,A_baseline,ex_ante_heuristic_not_global_optimum,4.943711,0.0,0.0,3.566014656186667e-05,,,,1,0,CONVERGED
+0.15,B_breadth_h025,ex_ante_heuristic_not_global_optimum,6.230007,6.0,0.0,0.000453520773859258,,,,1,0,CONVERGED
+0.15,C_ex_ante_hub_plus_source,ex_ante_heuristic_not_global_optimum,3.794975,6.0,0.0,0.0005927915598705388,,,,1,0,CONVERGED
+0.15,C_ex_ante_source_plus_downstream,ex_ante_heuristic_not_global_optimum,3.750628,6.0,0.0,0.00048225420171007133,,,,1,0,CONVERGED
+0.15,C_random_depth_mean_20draws,ex_ante_random_benchmark_not_global_optimum,4.478739,6.0,0.0,0.0005913023214230151,0.28863,3.759073,4.666743,20,0,FINITE_HORIZON_VALID_ALL_20

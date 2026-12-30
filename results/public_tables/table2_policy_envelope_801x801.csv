@@ -1,0 +1,16 @@
+Category_or_Metric,Area_or_Pct,Vertex_Count_or_Type,Qualification
+Equal-spend (=B): A-only,19.2066,123062,Zero-effort external benchmark
+Equal-spend (=B): B-only,17.0872,109492,Breadth winner among compared families
+Equal-spend (=B): C_full-only,62.3257,399400,Forced full-spend depth
+Equal-spend (=B): Ties,1.3805,9647,Exact or tolerance-band ties
+Optional-spend (<=B): B-only,14.7359,94430,High budget or convex cost
+Optional-spend (<=B): C_opt strict,55.4003,355020,Strictly improves on C_full and beats B
+Optional-spend (<=B): Winning Depth tie,21.1838,135728,C_opt = C_full winning over B and A
+Optional-spend (<=B): A=C_opt tie,7.2995,46776,Structural zero-spend inclusion
+Optional-spend (<=B): Other ties,1.3805,9647,Remaining multi-policy ties
+Total C_opt strictly improves C_full,72.9945,area-weighted,Across full 801x801 domain
+Sawtooth A bands removed,11.9071,area-weighted,b >= 1/N residual-site bands
+Boundary J_B = J_C_full_spend,0.2311,grid-edge,MET_ON_GRID_ESTIMATE
+Boundary J_B = J_C_leave_residual,0.6242,grid-edge,NOT_MET_EXCEEDS_0_5_PCT_TARGET
+Boundary J_A = J_B,0.1335,grid-edge,MET_ON_GRID_ESTIMATE
+Boundary J_A = J_C_full_spend,0.1353,grid-edge,MET_ON_GRID_ESTIMATE

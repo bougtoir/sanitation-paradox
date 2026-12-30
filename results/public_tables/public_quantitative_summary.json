@@ -1,0 +1,24 @@
+{
+  "B_only_area_frac": 0.147359,
+  "canonical_Delta": 0.8375,
+  "canonical_Phi": 1.89090909,
+  "n_vertices_801x801": 641601,
+  "network_total_weight": 27.0,
+  "pulsed_periodic_counts": {
+    "FINITE_HORIZON_TRANSIENT": 2158,
+    "PERIODIC_CONVERGED": 443
+  },
+  "pulsed_verified_counts": {
+    "CLEAR_NEGATIVE": 620,
+    "CLEAR_POSITIVE": 1930,
+    "TIE_ZERO": 51
+  },
+  "table_csv_sha256": {
+    "table1_model_parameters.csv": "a1db11292b2bf4d2f0e87e1ce7ec318a7a68b489131f8952a4696d5676ad2771",
+    "table2_policy_envelope_801x801.csv": "83574c67681d8c701da39a7a4a10f39e91700073e169509df70b0c802b7b1694",
+    "table3_pulsed_numerical_audit.csv": "55fb3606c633795df54ab64b0adaee7e0b5916f4771831bee078755e453a010b",
+    "table4a_network_n24_weighted_Jw.csv": "4d493034235e1d43be36746e47e039989e5bc8448afa250afa1d793038b9be0a",
+    "table4b_crct_mc_censoring.csv": "ef384772205fe564666624e2f1ddd42ef872a73084cddb52bd7a929c31261838"
+  },
+  "total_C_opt_improves_C_full_area_frac": 0.729945
+}

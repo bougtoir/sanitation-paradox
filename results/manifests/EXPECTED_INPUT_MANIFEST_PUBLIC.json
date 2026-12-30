@@ -1,0 +1,58 @@
+{
+  "results/phase0/feasibility_results/m0_dose_response_and_nulls.csv": {
+    "sha256": "310697ab1631aa8b5a45071a80376394b286ac41222154ee8edd6baa36ba9cc3",
+    "size_bytes": 38281
+  },
+  "results/phase1_5/sec1_policy_envelope/sec1_canonical_policy_comparison_n10.csv": {
+    "sha256": "3987173c0440a9d722a86136dc32ad116902b12a0ac27284f545d575166282e0",
+    "size_bytes": 1650
+  },
+  "results/phase1_5/sec1_policy_envelope/sec1_finite_n_scaling_linecuts.csv": {
+    "sha256": "0b3797e452519cd27db6a2f5403d23c54c6fcc3ea35801455162916dcb6d1787",
+    "size_bytes": 24412
+  },
+  "results/phase1_5/sec2_pulsed/sec2_matched_horizon_and_continuous_limit.csv": {
+    "sha256": "90f00726d5d59054e51c0cf8e03547569eb071699afa9ae94af8bf61f977bcc3",
+    "size_bytes": 1784
+  },
+  "results/phase1_5/sec2_pulsed/sec2_setup_cost_4way_comparison.csv": {
+    "sha256": "984a759436b87508dc53744f159656818618f505e73b75559978ae1da34fc3a9",
+    "size_bytes": 1911
+  },
+  "results/phase1_5/sec4_network_crct/sec4_network_n24_repaired.csv": {
+    "sha256": "b450a43f6de898705739835d32f2d66fc9a84b5db8ab9e477bc4794550fe8a49",
+    "size_bytes": 1470
+  },
+  "results/phase1_5/sec4_network_crct/sec4_crct_mc_censoring_repaired.csv": {
+    "sha256": "ef384772205fe564666624e2f1ddd42ef872a73084cddb52bd7a929c31261838",
+    "size_bytes": 3870
+  },
+  "results/phase1_6/sec1_pulsed/sec1_pulsed_51x51_closure.csv": {
+    "sha256": "caf58a72b464ec0434c49cb424a5ce3854e7448e07d1734ff56124cce095b63e",
+    "size_bytes": 876595
+  },
+  "results/phase1_6/sec1_pulsed/sec1_pulsed_closure_summary.json": {
+    "sha256": "ce71716f5923c5f90afd5af40d36b7d774a19670eb5cd4eef9edf667381b596c",
+    "size_bytes": 2843
+  },
+  "results/phase1_6/sec2_policy_envelope/P2_policy_envelope_801x801_arrays.npz": {
+    "sha256": "85103526ab42e72d158aaf80fddea182b7a6b4527ca0cddb583cfc10c579f20b",
+    "size_bytes": 4353363
+  },
+  "results/phase1_6/sec2_policy_envelope/sec2_policy_envelope_summary_1_6.json": {
+    "sha256": "dff015430e4fa9c4414adc70e81920b7ccb3bd6187c15c88fd22aceb6962b4cb",
+    "size_bytes": 3218
+  },
+  "results/phase1_6/sec2_policy_envelope/sec2_boundary_qualification_table.csv": {
+    "sha256": "c765676d13c3b7c74d39dd29de087ce6d94c66ecafbaa48f63248cd56d1688f1",
+    "size_bytes": 859
+  },
+  "references/raw/phase1_6/phase1_6_bibliography_acquisition_ledger.json": {
+    "sha256": "99d57837bd8649a3b4b05575a2bfe2d65ca6544f0a2b6bf14f67ba2fcab80fe5",
+    "size_bytes": 16341
+  },
+  "references/raw/phase2/phase2_new_references_acquisition_ledger.json": {
+    "sha256": "baeeccaf8e14cdd3071ca8ce4f6bd9682e5bb3c3c0d5ade7cfd83c6438e1d566",
+    "size_bytes": 6201
+  }
+}

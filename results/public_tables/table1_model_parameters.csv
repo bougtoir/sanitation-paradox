@@ -1,0 +1,8 @@
+Symbol,Definition,Units_Domain,Canonical_PoC_Value
+"r_H, r_C",Intrinsic growth rates of H and C,h^-1,"r_H=0.60, r_C=0.80"
+"m_H0, m_C0",Baseline mortality under mandatory baseline hygiene (h=0),h^-1,"m_H0=0.10, m_C0=0.10"
+"k_H, k_C","Incremental hygiene removal rates for h in [0,1]",h^-1,"k_H=0.55, k_C=1.60"
+"a_HH, a_CC",Intraspecific self-limitation coefficients,(burden*h)^-1,"a_HH=1.00, a_CC=1.00"
+"a_HC, a_CH",Interspecific competition coefficients,(burden*h)^-1,"a_HC=0.65, a_CH=0.25"
+"Delta, Phi",Competition determinant and competitive-release ratio,Delta:(burden*h)^-2; Phi:1,"Delta=0.8375, Phi=1.8909"
+"J_total, J_mean, J_w",Identical-site total/mean and weighted N=24 network burden (sum w_i=27),Model burden units,"N=10 (5..50); N=24 (hub=2.0, src=1.5, other=1.0)"

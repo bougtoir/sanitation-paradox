@@ -1,0 +1,135 @@
+{
+  "acquired_utc": "2026-12-30T10:21:23.586621+00:00",
+  "records": [
+    {
+      "ref_id": "R34",
+      "source_url": "https://api.crossref.org/works/10.1093/emph/eoac038",
+      "identifier": "10.1093/emph/eoac038",
+      "acquired_utc": "2026-12-30T10:21:11.474223+00:00",
+      "local_path": "references/raw/phase2/crossref_R34_10.1093_emph_eoac038.json",
+      "size_bytes": 11788,
+      "sha256": "ae13eef95967bcf8385c8e4c5e0b4e514e2c7b0be41edca64cf8bd035cb8eef0",
+      "license": "Crossref public metadata (CC0 / public API)"
+    },
+    {
+      "ref_id": "R35",
+      "source_url": "https://api.crossref.org/works/10.1016/j.mbs.2019.01.013",
+      "identifier": "10.1016/j.mbs.2019.01.013",
+      "acquired_utc": "2026-12-30T10:21:13.183303+00:00",
+      "local_path": "references/raw/phase2/crossref_R35_10.1016_j.mbs.2019.01.013.json",
+      "size_bytes": 13618,
+      "sha256": "be0896a57e23ffb56f0935742a51d787168f109d610d393cf3ad63ea6fa62fb1",
+      "license": "Crossref public metadata (CC0 / public API)"
+    },
+    {
+      "ref_id": "R36",
+      "source_url": "https://api.crossref.org/works/10.1007/s11538-023-01230-8",
+      "identifier": "10.1007/s11538-023-01230-8",
+      "acquired_utc": "2026-12-30T10:21:14.942318+00:00",
+      "local_path": "references/raw/phase2/crossref_R36_10.1007_s11538-023-01230-8.json",
+      "size_bytes": 25341,
+      "sha256": "916c9e1d00817a3699b92d6dfc9485d326100aa6c1862c20470a1b483e9554e8",
+      "license": "Crossref public metadata (CC0 / public API)"
+    },
+    {
+      "ref_id": "R37",
+      "source_url": "https://api.crossref.org/works/10.1007/s11538-025-01525-y",
+      "identifier": "10.1007/s11538-025-01525-y",
+      "acquired_utc": "2026-12-30T10:21:21.765945+00:00",
+      "local_path": "references/raw/phase2/crossref_R37_10.1007_s11538-025-01525-y.json",
+      "size_bytes": 19392,
+      "sha256": "f210e8666e3139d004f482decc96822bde72e28f61a2d6308a6ad215055f6bdc",
+      "license": "Crossref public metadata (CC0 / public API)"
+    },
+    {
+      "ref_id": "R38",
+      "source_url": "https://api.crossref.org/works/10.1007/s11538-022-01051-1",
+      "identifier": "10.1007/s11538-022-01051-1",
+      "acquired_utc": "2026-12-30T10:21:23.541482+00:00",
+      "local_path": "references/raw/phase2/crossref_R38_10.1007_s11538-022-01051-1.json",
+      "size_bytes": 29348,
+      "sha256": "a2c57c8cb9695b55af218deda9ff77ac24cf89f1190a45d28da7579ac1e393d2",
+      "license": "Crossref public metadata (CC0 / public API)"
+    }
+  ],
+  "verified": [
+    {
+      "ref_id": "R34",
+      "doi": "10.1093/emph/eoac038",
+      "title": "Hygiene may attenuate selection for antibiotic resistance by changing microbial community structure",
+      "authors": "Aspenberg, Magnus; Maad Sasane, Sara; Nilsson, Fredrik; Brown, Sam P; Wollein Waldetoft, Kristofer",
+      "year": 2023,
+      "journal": "Evolution, Medicine, and Public Health",
+      "volume": "11",
+      "issue": "1",
+      "page_or_article": "1-7",
+      "status": "VERIFIED_CROSSREF_LIVE",
+      "note": "Aspenberg et al. 2023 EMPH \u2014 hygiene & metacommunity competitive release"
+    },
+    {
+      "ref_id": "R35",
+      "doi": "10.1016/j.mbs.2019.01.013",
+      "title": "Optimal control of environmental cleaning and antibiotic prescription in an epidemiological model of methicillin-resistant Staphylococcus aureus infections in hospitals",
+      "authors": "Huang, Qimin; Huo, Xi; Ruan, Shigui",
+      "year": 2019,
+      "journal": "Mathematical Biosciences",
+      "volume": "311",
+      "issue": "",
+      "page_or_article": "13-30",
+      "status": "VERIFIED_CROSSREF_LIVE",
+      "note": "Huang, Huo & Ruan 2019 Math Biosci \u2014 optimal control of hospital environmental cleaning"
+    },
+    {
+      "ref_id": "R36",
+      "doi": "10.1007/s11538-023-01230-8",
+      "title": "Optimizing Antimicrobial Treatment Schedules: Some Fundamental Analytical Results",
+      "authors": "Katriel, Guy",
+      "year": 2024,
+      "journal": "Bulletin of Mathematical Biology",
+      "volume": "86",
+      "issue": "1",
+      "page_or_article": "1",
+      "status": "VERIFIED_CROSSREF_LIVE",
+      "note": "Katriel 2023 Bull Math Biol \u2014 optimizing antimicrobial treatment schedules"
+    },
+    {
+      "ref_id": "R37",
+      "doi": "10.1007/s11538-025-01525-y",
+      "title": "Deriving Optimal Treatment Timing for Adaptive Therapy: Matching the Model to the Tumor Dynamics",
+      "authors": "Gallagher, Kit; Strobl, Maximilian A. R.; Anderson, Alexander R. A.; Maini, Philip K.",
+      "year": 2025,
+      "journal": "Bulletin of Mathematical Biology",
+      "volume": "87",
+      "issue": "10",
+      "page_or_article": "146",
+      "status": "VERIFIED_CROSSREF_LIVE",
+      "note": "Bull Math Biol 2025 \u2014 optimal treatment timing for adaptive therapy under discrete intervals"
+    },
+    {
+      "ref_id": "R38",
+      "doi": "10.1007/s11538-022-01051-1",
+      "title": "Impact of the WHO Integrated Stewardship Policy on the Control of Methicillin-Resistant Staphyloccus aureus and Third-Generation Cephalosporin-Resistant Escherichia coli: Using a Mathematical Modeling Approach",
+      "authors": "Terefe, Y. A.; Kassa, S. M.; Njagarah, J. B. H.",
+      "year": 2022,
+      "journal": "Bulletin of Mathematical Biology",
+      "volume": "84",
+      "issue": "9",
+      "page_or_article": "97",
+      "status": "VERIFIED_CROSSREF_LIVE",
+      "note": "Bull Math Biol 2022 \u2014 WHO integrated stewardship policy MRSA & E. coli ODE"
+    }
+  ],
+  "kotay_e5_local_check": {
+    "xml_exists": true,
+    "xml_sha256": "f6bcbf8d92e6c420d38312bfb38f1d2388ff31c2983dd66d9edc71039c9166e1",
+    "mentions_0.741": 1,
+    "mentions_0.034": 1,
+    "mentions_Enterobacterales": 23,
+    "mentions_carbapenemase": 16,
+    "mentions_Day 35": 1,
+    "mentions_D35": 16,
+    "mentions_74.1": 0,
+    "mentions_3.4": 0,
+    "snippet_74": "treated sinks regardless of treatment interval or total treatments administered, dominating the sink-drain biofilm communities by D35 (mean relative abundance: 0.741 [SD: \u00b10.161]). This resurgence in Enterobacterales in treated sink-drains coincided with a marked decrease in relative abundance in several taxa commonly assoc"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "resolution": "801x801",
+  "domain": {
+    "b_frac": [
+      0.0,
+      1.0
+    ],
+    "gamma": [
+      0.5,
+      2.5
+    ],
+    "n_sites": 10
+  },
+  "denominator_total_cells": 641601,
+  "equal_spend_baseline_categories": {
+    "A_only_count": 123062,
+    "A_only_area_frac": 0.192066,
+    "B_only_count": 109492,
+    "B_only_area_frac": 0.170872,
+    "C_full_only_count": 399400,
+    "C_full_only_area_frac": 0.623257,
+    "Ties_count": 9647,
+    "Ties_area_frac": 0.013805
+  },
+  "inequality_budget_policy_envelope_categories": {
+    "A_only_count": 0,
+    "A_only_area_frac": 0.0,
+    "A_only_structural_note": "STRUCTURAL: baseline A (k=0, h_res=0) is a member of the <=B feasible depth family; A-only=0.0% is an algebraic inclusion property, NOT evidence of universal depth benefit.",
+    "B_only_count": 94430,
+    "B_only_area_frac": 0.147359,
+    "C_opt_strictly_beats_C_full_and_wins_count": 355020,
+    "C_opt_strictly_beats_C_full_and_wins_area_frac": 0.554003,
+    "Depth_tie_C_full_eq_C_opt_wins_count": 135728,
+    "Depth_tie_C_full_eq_C_opt_wins_area_frac": 0.211838,
+    "Tie_A_and_C_opt_low_budget_count": 46776,
+    "Tie_A_and_C_opt_low_budget_area_frac": 0.072995,
+    "Other_ties_count": 9647,
+    "Other_ties_area_frac": 0.013805
+  },
+  "nontrivial_comparisons": {
+    "total_C_opt_strictly_improves_C_full_area_frac": 0.729945,
+    "sawtooth_A_bands_removed_by_C_opt_area_frac": 0.119071,
+    "low_b_A_ties_C_opt_area_frac": 0.072995
+  },
+  "scope_and_proof_qualifications": {
+    "finite_N_gamma1_LP_proof": "Partition [0,1]^N into segment boxes where H*(h) is affine on each site's segment, then optimize the resulting linear objective on each box (exact finite-N global solution for gamma=1 under stated M0 equilibrium assumptions; NO global convex epigraph claim; does NOT generalize to nonlinear cost gamma!=1 or spatial networks).",
+    "scaling_qualifications": "O(1/N) is an upper bound on per-site residual contribution given bounded response (not a universal exact convergence rate); O(1) Breadth excess is the demonstrated nonvanishing canonical example (not a universal claim).",
+    "boundary_threshold_qualification": "B = C_leave_residual 401->801 estimate is 0.6242% (> 0.5% target: NOT MET due to discrete floor(Nb) step jumps). All boundary metrics are tol-aware grid-edge interpolation estimates, not certified continuous boundaries."
+  },
+  "semantic_array_hashes_801x801": {
+    "pre_equal_spend_category_int8_sha256": "18a321140e41b8e3ecd042ba727d623cae8a526878be6b51236968f2dd60cee6",
+    "env_le_budget_category_int8_sha256": "d56090f00bedd590465eb96a38c39a9d172f1fad088e23ec373d6787b51fb01e",
+    "J_A_f64_sha256": "a22154f9abaabd66d6beb3a9af88bad1511c79ebe68bffbc81d4830413d382e3",
+    "J_B_f64_sha256": "c591ab1e08a464b0e6dc29c1e6af790561da7f2468733d3bd17cd27679c0e570",
+    "J_C_full_f64_sha256": "6f6bbe4dc75d0012e01ae5dce015e87a7f7aeda75beefe87fe8f4e9d7b59f0b6",
+    "J_C_leave_f64_sha256": "57088964192f805581bbd7b71c06cde84eda1ee8b97aa09ee7dc5a24285009f4",
+    "J_C_best_f64_sha256": "428a501a23df41e4d8ece879ab6ef876bed6da8beb6a0e481c585f4bf3d46510"
+  },
+  "exported_npz_file": "P2_policy_envelope_801x801_arrays.npz",
+  "exported_npz_size_bytes": 4353363
+}

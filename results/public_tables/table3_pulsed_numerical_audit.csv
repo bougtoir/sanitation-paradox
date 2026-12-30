@@ -1,0 +1,8 @@
+Audit_Metric,Observed_Value,Cell_Count,Qualification
+Full-grid RK45 vs DOP853 max |diff|,1.199864e-03,2601,All 51x51 grid cells audited
+Small-delta subset max |diff|,7.119425e-05,13,|delta| < 1e-3 nonzero-u subset
+3rd-level DOP12 vs DOP13 max |diff|,8.249128e-08,247,Flagged nonzero-u cells only
+3rd-level DOP12 vs Radau max |diff|,2.412140e-07,247,0 sign reversals; 0 failed; 0 unresolved
+u=0 shared baseline spread / Pass1 max,2.870e-14 / 8.563e-15,51,Shared zero-dose identity check
+Verified counts (+ / - / 0),1930 / 620 / 51,2601,Trapezoid pos area frac = 0.7566
+Periodic converged (<=1e-4) / transient / insuff,443 / 2158 / 0,2601,Terminal-pulse cells = 153

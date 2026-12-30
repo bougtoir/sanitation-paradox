@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sanitation-paradox"
+version = "0.2.1"
+description = "Ecological and operations-research framework for incremental environmental hygiene under microbial competition."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pandas",
+    "pyyaml",
+    "networkx",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+manuscript = ["python-docx", "lxml"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
